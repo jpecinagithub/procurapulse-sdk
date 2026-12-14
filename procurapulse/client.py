@@ -32,7 +32,7 @@ class ProcuraPulse:
     * Via RapidAPI (normal): pass ``api_key`` with your RapidAPI key.
       Requests go to the RapidAPI host with ``X-RapidAPI-Key`` and
       ``X-RapidAPI-Host`` headers, and your plan quota applies
-      (BASIC 100/month, PRO 10,000, ULTRA 50,000, MEGA 150,000).
+      (BASIC 250/month, PRO 10,000, ULTRA 50,000, MEGA 150,000).
     * Direct (only if the operator gave you a direct key): pass
       ``direct_key`` and ``base_url``. Requests use ``X-API-Key``.
 
@@ -140,10 +140,10 @@ class ProcuraPulse:
         """Sources, honest coverage and last sync of each feed."""
         return self._request("GET", "/v1/sources")
 
-    # -- alerts (paid plans) -------------------------------------------
+    # -- alerts --------------------------------------------------------
     def create_alert(self, name: str, webhook_url: str, **filters) -> dict:
         """Create a saved-search alert. The response includes the signing
-        secret (shown once). BASIC cannot create alerts; PRO 3, ULTRA 10,
+        secret (shown once). Alert limits: BASIC 1, PRO 5, ULTRA 15,
         MEGA 30."""
         return self._request("POST", "/v1/alerts",
                              body={"name": name, "webhook_url": webhook_url, **filters})

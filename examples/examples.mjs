@@ -43,7 +43,7 @@ console.log(hits.pagination.total, "hospital-cleaning tenders open");
 const soon = await call("/v1/deadlines", { days: 7, region: "ES23" });
 console.log(soon.pagination.total, "closing in 7 days in La Rioja");
 
-// 4) Create a webhook alert (paid plans: PRO 3, ULTRA 10, MEGA 30)
+// 4) Create a webhook alert (BASIC 1, PRO 5, ULTRA 15, MEGA 30)
 if (process.env.CREATE_ALERT === "1") {
   const alert = await call("/v1/alerts", {}, {
     method: "POST",

@@ -2,7 +2,7 @@
 
 Official client for the ProcuraPulse API: structured public procurement
 data for Spain and the EU (TED notices executed in Spain + Spain's PLACSP
-platform), with saved-search alerts and signed webhooks on paid plans.
+platform), with saved-search alerts and signed webhooks on every plan.
 
 Subscribe on RapidAPI:
 https://rapidapi.com/jpecina/api/procurapulse-spain-eu-public-tenders-api

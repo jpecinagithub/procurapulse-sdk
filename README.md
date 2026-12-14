@@ -5,20 +5,21 @@ public procurement data for Spain and the EU — TED notices with place of
 performance in Spain plus Spain's PLACSP platform, normalized into one model
 with buyer, CPV, territory (NUTS), amounts, deadlines, award winners and a
 link to the official notice. Saved-search alerts with signed webhooks are
-included in paid plans.
+included in every plan.
 
 Subscribe and get your key on RapidAPI:
 <https://rapidapi.com/jpecina/api/procurapulse-spain-eu-public-tenders-api>
 
 | Plan | Price | Requests/month | Webhook alerts |
 |---|---:|---:|---:|
-| BASIC | $0 | 100 | — |
-| PRO | $12 | 10,000 | 3 |
-| ULTRA | $29 | 50,000 | 10 |
-| MEGA | $59 | 150,000 | 30 |
+| BASIC | $0 | 250 | 1 |
+| PRO | $4.99 | 10,000 | 5 |
+| ULTRA | $9.99 | 50,000 | 15 |
+| MEGA | $19.99 | 150,000 | 30 |
 
-Hard monthly limits, no overage charges. One API request counts as one
-request regardless of how many tenders it returns (max 100 per page).
+Launch pricing until March 31, 2027. Hard monthly limits, no overage
+charges. One API request counts as one request regardless of how many
+tenders it returns (max 100 per page).
 
 ## Install
 
@@ -52,7 +53,7 @@ cpv = client.catalogue_cpv(level="division")
 stats = client.stats()
 ```
 
-## Alerts and webhooks (paid plans)
+## Alerts and webhooks
 
 ```python
 alert = client.create_alert(
