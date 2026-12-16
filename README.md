@@ -13,11 +13,11 @@ Subscribe and get your key on RapidAPI:
 | Plan | Price | Requests/month | Webhook alerts |
 |---|---:|---:|---:|
 | BASIC | $0 | 250 | 1 |
-| PRO | $4.99 | 10,000 | 5 |
-| ULTRA | $9.99 | 50,000 | 15 |
-| MEGA | $19.99 | 150,000 | 30 |
+| PRO | $19 | 10,000 | 5 |
+| ULTRA | $49 | 50,000 | 15 |
+| MEGA | $99 | 150,000 | 30 |
 
-Launch pricing until March 31, 2027. Hard monthly limits, no overage
+Hard monthly limits, no overage
 charges. One API request counts as one request regardless of how many
 tenders it returns (max 100 per page).
 
